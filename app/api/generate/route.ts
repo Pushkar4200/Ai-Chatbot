@@ -47,7 +47,10 @@ Sections to creatively mix and match (Use at least 6):
 - Interactive Action (Gradient CTA / Form)
 - Modern Footer
 
-Make the site look like it was hand-coded by an absolute master frontend engineer using Tailwind CSS.`;
+Make the site look like it was hand-coded by an absolute master frontend engineer using Tailwind CSS.
+
+VISIBILITY RULE (critical):
+- Do NOT show any badge, label, chip, or paragraph that mentions "SLDS", "Lightning Design System", "design tokens", or similar implementation details. Customer-facing copy must never reference the design system by name.`;
 
 export async function POST(req: Request) {
   try {
